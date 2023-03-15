@@ -8,6 +8,6 @@ Thösam scrum master
 
 # Luc
 
-# Thösam
+# Thösam (scrum master)
 
 # Eric
