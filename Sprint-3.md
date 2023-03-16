@@ -1,11 +1,13 @@
 # David
 
-# Luc
+# Mikael
 
 # Aymeric
 
-# Mikael
+# Luc
 
 # Thösam
 
 # Eric
+
+# Overall team
