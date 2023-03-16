@@ -1,4 +1,4 @@
-Thösam scrum master
+Thösam as the scrum master
 
 # David
 During the bootcamp, I completed the login functionality and was pleased to see that it was used throughout the second sprint and performed as expected. I made a wise decision to work on the complete registration task, as it relied heavily on the codebase I had developed in the previous sprint, resulting in a productive use of my time.
