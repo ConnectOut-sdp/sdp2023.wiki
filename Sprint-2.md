@@ -17,7 +17,16 @@ I spent too much time trying to understand the purpose of my task rather than do
 I also lost a lot of time because I am not comfortable with Android. I hope to get better as the sprints go on. In the end, I only did the bigger of my two tasks.
 
 # Thösam (scrum master)
+I only managed to implement one of my tasks due to issues with continuous integration and issues with android studio. For example, all tests pass locally but not on github resulting in a failed pull request. David and Luc were kind to help me but it didn't lead anywhere. Spent too much time on those problems and finally managed to merge by commenting all my tests. On the positive side, I did have time to prepare a demo for the app.
+
+In hindsight, I should have committed to doing less things because I am not experienced with Android development.
+
 
 # Eric
-My First sprint well. I manage to match approximatively the times estimates given (+- 30 min).
+My First sprint went well. I manage to match approximatively the times estimates given (+- 30 min).
 I realized that for next sprint trying to combine both issues into one pull request might be more suitable, to reduce the waiting time for reviews. On the positive side, I got a deeper understanding of the MVVM pattern, storing & fetching queries in firebase and how to format XML files.
+
+# Overall team
+We implemented almost all of the user stories we had assigned to this sprint, and we believe the remaining ones are still high-priority and should stay.
+
+Some of our time estimates were on point, some were a bit underestimated. We do not all work at the same pace and we hope that we will all improve in android development and become more efficient throughout the next weeks.
