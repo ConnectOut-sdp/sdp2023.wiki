@@ -1,6 +1,8 @@
+Mikael as the Scrum Master
+
 # David
 
-# Mikael
+# Mikael (Scrum master)
 
 # Aymeric
 
