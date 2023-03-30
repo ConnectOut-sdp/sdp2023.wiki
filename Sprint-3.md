@@ -6,13 +6,21 @@ On a positive note, while reviewing a teammate's pull request, I discovered that
 In addition to the refactor, I efficiently completed my other assigned tasks by reusing and adapting existing modularized code in our codebase. This allowed me to finish my tasks quickly and contributed to the overall success of the sprint.
 
 # Mikael (Scrum master)
+TODO
 
 # Aymeric
+This sprint I implemented the chat into our wonderful application. There were two tasks: UI and firebase. Once again I finished both during the first weekend which works amazingly for me. Honestly, I really had a blast with these tasks and am really starting to appreciate the intricateness of android apps. This week no one depended on my tasks, because I wanted to learn from the issues encountered during the previous one. The team is working together in a very productive manner. There is always someone available to help with issues that we are facing. We are learning a lot about scrum and android programming in a great work environment with just enough constructive criticism.
 
 # Luc
+The sprint went without any particular problem for me.  The time allocated to each of my tasks was quite accurate.  I'm happy to have learned new things with it.  For the following weeks, maybe I should take a little more care with the Pull Request.
+But I spend to much time overall to remerge again and again, with the CI each time,from the main waiting that somebody valideted the requested changes
 
 # Thösam
+During this sprint, I focused on implementing the QR code feature. It took me some time to find an efficient way to generate a we code and think about the logic behind. Gratefully my part was totally independent from the others, however merging resulted in taking longer time to solve bugs.
+Also reviewing Mikael’s pull request was relatively easy because what he coded was very clean.
 
 # Eric
+This sprint went well at first. Sadly, I had to realise two pull requests as features I was implementing were too different. Despite finishing early the features I was assigned to, I had to wait before merging since my task depended multiple other ones. I will try for next sprint to reduce dependencies with other tasks. On the positive side, I got a deeper understanding of how to create XML files and overall learn more about the Filtering queries in a Firebase.
 
 # Overall team
+TODO
