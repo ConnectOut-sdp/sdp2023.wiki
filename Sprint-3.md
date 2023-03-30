@@ -6,7 +6,9 @@ On a positive note, while reviewing a teammate's pull request, I discovered that
 In addition to the refactor, I efficiently completed my other assigned tasks by reusing and adapting existing modularized code in our codebase. This allowed me to finish my tasks quickly and contributed to the overall success of the sprint.
 
 # Mikael (Scrum master)
-TODO
+My tasks were both on implementing the events filtering, but in the first week of the sprint I was more waiting for #42 (principal events view by Eric) and on PR56 (list mode by David who was firstly more focused on the big refactoring). This made me nervous when the refactoring was taking more time than expected because my tasks were really dependant on these and I couldn't work much on UI + testing UI. For the next sprints I will take care to not find myself in such situation again. Apart from that, when I could have started to work on my tasks all went pretty good.
+
+As the scrum master for this sprint I was happy how my teammates were easily joinable and available for organising the scrum meetings and all about communication in general. I had no particular issue with my role, it was a nice experience to feel more personally involved in the project apart from only developing.
 
 # Aymeric
 This sprint I implemented the chat into our wonderful application. There were two tasks: UI and firebase. Once again I finished both during the first weekend which works amazingly for me. Honestly, I really had a blast with these tasks and am really starting to appreciate the intricateness of android apps. This week no one depended on my tasks, because I wanted to learn from the issues encountered during the previous one. The team is working together in a very productive manner. There is always someone available to help with issues that we are facing. We are learning a lot about scrum and android programming in a great work environment with just enough constructive criticism.
