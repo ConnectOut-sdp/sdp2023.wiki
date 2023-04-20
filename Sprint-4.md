@@ -1,4 +1,5 @@
 # David
+This time we did not have any conflicts like the previous sprint, thanks to the fact our codebase is well modularised I was able to work on my task comfortably. This time I made a more challenging task and worked out great, but I had to sacrifice my two other smaller tasks which is a consequence of underestimation of the challenging one. Next time I will be more reasonable and do less fancy features (or at least add a larger uncertainty factor in my estimation), so that all tasks that I assigned myself can be done.
 
 # Mikael
 
