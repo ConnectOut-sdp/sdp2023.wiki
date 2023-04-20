@@ -7,6 +7,7 @@ This time we did not have any conflicts like the previous sprint, thanks to the 
 During this sprint, I had two tasks. The first one consisted of the User-interface and firebase for the calendar view of the registered events. This task wasn't too complex in practice; however, I faced a major issue when running the tests in the CI. Indeed, the tests worked locally but not on the CI. After many hours of debugging, I concluded that the CI was in another timezone which caused the Calendar test to fail. This issue made me lose too much time (4 hours over the estimated time) so I didn't do my second task. In hindsight, I'm not sure there was any way of avoiding this issue. I'd say that without it my time estimation was spot on, but when programming it is quite inevitable to end up facing such issues.
 
 # Luc
+This sprint was ok, I had some issue with the organisation because I don't know where was the extra week in this sprint and I have planned on this. But Overall, I was ok. I have found that going to other members of the group to get another point of view helps to avoid being stuck for hours on end on the same problem. I also overestimate a bit one task.
 
 # Thösam
 During this sprint, I focused on implementing form validation for edit profile and event creation, but also the local persistence (offline mode). It took me some time to understand the logic behind the local persistence and how it worked with Firebase. Since I had some time left, I added a cancel button to the edit profile too. I didn't encounter any difficult problem.
