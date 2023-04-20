@@ -3,6 +3,7 @@
 # Mikael
 
 # Aymeric (scrum master)
+During this sprint, I had two tasks. The first one consisted of the User-interface and firebase for the calendar view of the registered events. This task wasn't too complex in practice; however, I faced a major issue when running the tests in the CI. Indeed, the tests worked locally but not on the CI. After many hours of debugging, I concluded that the CI was in another timezone which caused the Calendar test to fail. This issue made me lose too much time (4 hours over the estimated time) so I didn't do my second task. In hindsight, I'm not sure there was any way of avoiding this issue. I'd say that without it my time estimation was spot on, but when programming it is quite inevitable to end up facing such issues.
 
 # Luc
 
@@ -14,3 +15,4 @@ Globally, my sprint went well, especially since my tasks were complementary rath
 Despite rather complex problems in both of my issues(data races in participant update and asynchronous filtering) a bit of research prevailed. Therefore, I learned and remembered how to handle asynchronous situations with different interfaces LiveData, CompletableFuture and Tasks with firebase.
 
 # Overall team
+The team worked very well this sprint. We had very few issues with interdependencies which is a big improvement from the previous weeks. The app is starting to become more intricate yet our great communication and teamwork is helping us tackle issues with great efficiency.
