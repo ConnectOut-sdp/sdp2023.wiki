@@ -3,6 +3,8 @@ This time we did not have any conflicts like the previous sprint, thanks to the 
 
 # Mikael
 
+I had some unforeseen problems that happened during my tasks, basically some old unit tests that did not passed. I spent way too much time trying to figure out what posed the problem. I found one of them for one task, but still not for the other one. Apart from that, the two functionalities have been completely implemented, but maybe not rigorously tested due to lack of time. What was cool this time is that my tasks did not depend on those of someone else!
+
 # Aymeric (scrum master)
 During this sprint, I had two tasks. The first one consisted of the User-interface and firebase for the calendar view of the registered events. This task wasn't too complex in practice; however, I faced a major issue when running the tests in the CI. Indeed, the tests worked locally but not on the CI. After many hours of debugging, I concluded that the CI was in another timezone which caused the Calendar test to fail. This issue made me lose too much time (4 hours over the estimated time) so I didn't do my second task. In hindsight, I'm not sure there was any way of avoiding this issue. I'd say that without it my time estimation was spot on, but when programming it is quite inevitable to end up facing such issues.
 
