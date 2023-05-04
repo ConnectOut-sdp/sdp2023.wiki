@@ -1,4 +1,4 @@
-# David
+# David (scrum master)
 
 # Mikael
 
