@@ -1,4 +1,5 @@
 # David (scrum master)
+I'm thrilled to report that I completed all my tasks on time this sprint. The code I developed in the previous sprint for selecting images from the gallery was well modularized, making it easy to adapt and reuse for the task of uploading images in chat this sprint. As our app starts to take shape and connect all of our different components, I took the initiative to complete additional tasks, even though they were not originally assigned to me for this sprint. It's been incredibly satisfying to see the app become usable from a general perspective for the first time. Overall, I'm pleased with my progress this sprint and the continued development of our app.
 
 # Mikael
 
