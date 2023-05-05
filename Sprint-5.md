@@ -10,6 +10,7 @@ I'm thrilled to report that I completed all my tasks on time this sprint. The co
 During this sprint, my focus was on fixing the tests in our CI process. Although this task was challenging and time-consuming, I was able to complete it successfully quickly to allow the other members of the team to work properly. Despite the initial difficulties, our team's persistence and collaborative efforts helped us overcome the obstacles and accomplish our goals.
 
 # Thösam
+During this sprint, my focus was to implement a notification system for notifications. This task was really time-consuming. We all thought creating a notification system that reminds users of an event they were participating in was a good idea. However, the way I implemented this feature led to a wall: with firebase cloud messaging we can send instant notifications but we cannot schedule notifications (we can only do this manually in test mode). Because the scheduling is not currently supported, I couldn't finish this task. However, we could later implement a feature where the owner of an event could sent automatically a notification to all users that are subscribed to the topic (without scheduling, with a trigger like a send button). An alternative would be to use something like google calendar which would be hard to integrate with or to use Google Cloud Scheduler which would be costly for us (I really tried to find some alternative but none of the options was good enough).
 
 # Eric
 
