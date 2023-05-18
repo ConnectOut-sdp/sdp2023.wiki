@@ -3,7 +3,7 @@
 # Mikael
 
 # Aymeric
-# Luc
+# Luc (scrum master)
 
 # Thösam
 
