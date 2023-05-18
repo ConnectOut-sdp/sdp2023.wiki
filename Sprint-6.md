@@ -1,7 +1,7 @@
 # David
 During this destabilisation sprint, we had to work on the Post feature, which was in fact a handmade version of Instagram 😎️️️️️️.\
 I focused heavily on the quality of code organisation : with Eric, we first defined the interface of the post model, allowing us to focus on our respective tasks and avoid big conflicts.\
-My tasks included implementing the UI for a Post, as well as the creation and fetching of posts from the model. I put in a lot of effort because I ensured that Firebase was correctly encapsulated and that the checks for post access were done properly (rather than blindly pushing/fetching a post without any checks on the access rights), because this was the sprint during which I worked the most.
+My tasks included implementing the UI for a Post, as well as the creation and fetching of posts with the model. I put in a lot of effort because I ensured that Firebase was correctly encapsulated and that the checks for post access were done properly (rather than blindly pushing/fetching a post without any checks on the access rights), because this was the sprint during which I worked the most.
 
 # Mikael
 
