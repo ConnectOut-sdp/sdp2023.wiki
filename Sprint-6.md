@@ -4,6 +4,7 @@ I focused heavily on the quality of code organisation : with Eric, we first defi
 My tasks included implementing the UI for a Post, as well as the creation and fetching of posts with the model. I put in a lot of effort because I ensured that Firebase was correctly encapsulated and that the checks for post access were done properly (rather than blindly pushing/fetching a post without any checks on the access rights), because this was the sprint during which I worked the most.
 
 # Mikael
+This sprint went quite good for me. My tasks were not about the destabilization sprint, but a completely independant task about refactoring the profiles filtering. There was a lot of clean coding to do and refactoring of the fragments organization to make them more modulable and reusable.
 
 # Aymeric
 I did not participate in this sprint for personal reasons, and I will accept the consequences. I did leave the project in very capable hands though!!! The guys were amazing this week and did an excellent job for the destabilization sprint. The app is looking really good and I am very proud of what we have accomplished up to now. I'm looking forward to polishing the app for the final sprint!
