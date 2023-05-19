@@ -14,6 +14,9 @@ Even though I had to wait in part on other tasks, this sprint was easier for me 
 # Thösam
 
 # Eric
+Overall, my sprint was pretty good,
+Moving the add button was a bit technical mainly in the UI part as it is adapt depending on the view. My main task, adding the view model, was easy too but technical as it required knowledge on how to manage drawer-adaptive fragments and make sure that it adapts in all conditions.
+Overall, it was a nice sprint !
 
 # Overall team
 The departure of one of our team members during this sprint added to the already challenging nature of the destabilization task, which involved creating the entire Instagram's Post feature from scratch. However, we are pleased to announce that despite this significant challenge, the team remained remarkably stable and successfully delivered the requested feature, along with accomplishing several other tasks. While a few members specifically dedicated their efforts to the destabilization task, the rest of the team diligently completed their assigned work, ensuring progress in line with our team's goals.
