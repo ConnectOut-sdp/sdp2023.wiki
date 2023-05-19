@@ -13,6 +13,7 @@ I did not participate in this sprint for personal reasons, and I will accept the
 Even though I had to wait in part on other tasks, this sprint was easier for me to organize. My tasks were finished on time and there was no big merge to do in my case. Thanks to Aymeric's previous work on the chat, comments under posts were easier to implement. As everything went smoothly, I decided to fix some minor bugs and to increase a bit the coverage of the tests concerning my part.
 
 # Thösam
+This sprint was the best so far for me. I finished both my tasks before Thursday evening and I didn't encounter any major technical difficulty. I linked the QR code with the application, improved test coverage and added code for the validations of date and time in the event creation form.
 
 # Eric
 Overall, my sprint was pretty good,
