@@ -10,6 +10,7 @@ In the start I had two tasks because I hadn't quite understood the extent of the
 To conclude SDP I'd say that it was a challenging but very satisfying project. It was great to discover the complexity of group work!!! The assistants were helpful and gave us a fun destabilization. Would definitely recommend this class!!!
 
 # Luc
+I didn't code this sprint, as I had to focus on my Bachelor's project. I just attended the meeting to take part in the decisions and reviewed a few PRs. The project is in good hands with my teammates.
 
 # Thösam
 
