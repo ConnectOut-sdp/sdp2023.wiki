@@ -1,5 +1,8 @@
 # David
-
+One challenging task I tackled was refactoring the edit profile feature, which had a rudimentary UI, and merging it with the completion profile, which had a more polished interface. The goal was to create a unified and enhanced edit profile experience. The new edit profile now supports various functionalities, including profile picture selection and form validations.
+Working on this sprint was highly satisfying as I managed to address several issues and add missing functionalities to the app. These included creating event images, liking a Post that display with progress animation, and enhancing the edit profile. All those little animations/toasts that are showed as feedback to the user are so fun to play with and very satisfying to implement (except the testing part :D)
+Throughout this one-week sprint, I accomplished twice the number of tasks compared to previous sprints, the tasks were smaller and easier to implement because I have become very familiar with the codebase and gained valuable experience in Android development through this course. 
+This was my first time working in scrum metodology with a large team. It was very interesting and learned a lot of things in team project managment. This experience may prove useful in our future professional careers as well!!
 # Mikael
 
 # Aymeric
