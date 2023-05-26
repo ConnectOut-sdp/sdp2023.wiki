@@ -3,7 +3,9 @@ One challenging task I tackled was refactoring the edit profile feature, which h
 Working on this sprint was highly satisfying as I managed to address several issues and add missing functionalities to the app. These included creating event images, liking a Post that display with progress animation, and enhancing the edit profile. All those little animations/toasts that are showed as feedback to the user are so fun to play with and very satisfying to implement (except the testing part :D)
 Throughout this one-week sprint, I accomplished twice the number of tasks compared to previous sprints, the tasks were smaller and easier to implement because I have become very familiar with the codebase and gained valuable experience in Android development through this course. 
 This was my first time working in scrum metodology with a large team. It was very interesting and learned a lot of things in team project managment. This experience may prove useful in our future professional careers as well!!
+
 # Mikael
+Ma sprint went very well. I had to fix a bug when filtering the profiles in the community activity and participants list in event activity. What was cool is that I managed to finish and merge sooner than usually so I had no conflicts to solve :) (which usually takes much unexpected additional time)
 
 # Aymeric
 This sprint was quite nice. It's very satisfying to see what our app looks like after a whole semester of hard work. I kind of feel like a proud parent :)
