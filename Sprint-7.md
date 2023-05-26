@@ -21,5 +21,6 @@ I didn't code this sprint, as I had to focus on my Bachelor's project. I just at
 I attended the scrum meetings and worked in both my tasks. I have found a solution that solves both of them. And more than code, I spend the majority of my time thinking about different ways to solve those 2 bugs and found out a good solution. Overall I am happy with our project, it was the first time working on such a project with a team and I think that we managed to do a good job as a team. And also I’d like to thank our 2 beautiful assistants for giving us guidance in this project.
 
 # Eric (scrum master)
+Overall, my sprint was pretty good, fixing the bug was quite technical and took some time even though it did not require a lot of changes, changing the color was quite troublesome as it was difficult to get everyone's approval! I also did the date filter as it was needed.
 
 # Overall team
