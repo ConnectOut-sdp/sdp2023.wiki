@@ -24,3 +24,4 @@ I attended the scrum meetings and worked in both my tasks. I have found a soluti
 Overall, my sprint was pretty good, fixing the bug was quite technical and took some time even though it did not require a lot of changes, changing the color was quite troublesome as it was difficult to get everyone's approval! I also did the date filter as it was needed.
 
 # Overall team
+Overall, even though we finished our sprint at the last second, I would say that it went pretty well, all old bugs were solved. And thanks to our hard work, we have up to now the highest coverage with a pleasant looking app.
